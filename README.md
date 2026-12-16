@@ -6,12 +6,12 @@ Responsive maintenance and remodeling landing page. Plain HTML, CSS, and JavaScr
 
 - Responsive navigation and service links
 - Filterable photo gallery with accessible modal and Escape-to-close
-- Appointment-request and contact forms with browser validation
+- Live Calendly consultation calendar and contact form with browser validation
 - Email drafts addressed to maintenancesharks@gmail.com
 
 ## Important delivery behavior
 
-Forms open the visitor's email application using mailto. Visitors must send the email themselves. Nothing is submitted to a server, and appointments are not automatically confirmed. For reliable online delivery and real-time booking, connect an approved form endpoint and a scheduling service (for example, a company-owned Calendly link) when available. No credentials belong in this public repository.
+Appointments are booked through https://calendly.com/maintenancesharks/30min — 30-minute phone consultations, Monday–Friday, 9 a.m.–5 p.m. America/Los_Angeles. Calendly collects the customer phone number and handles booking confirmation. The contact form opens the visitor's email application using mailto; visitors must send the email themselves. No credentials belong in this public repository.
 
 The gallery uses Unsplash reference photography, clearly labeled as inspiration. Replace these with the company's actual work. Fonts load from Google Fonts; system fonts provide a fallback. Confirm service offerings and add the company's service area before promoting the site.
 
